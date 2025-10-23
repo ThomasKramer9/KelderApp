@@ -1,0 +1,9 @@
+{
+  "name": "kelderapp",
+  "version": "1.0.0",
+  "description": "Slimme Kelder - gedeelde voorraadbeheer app",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js"
+  }
+}

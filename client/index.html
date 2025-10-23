@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slimme Kelder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Slimme Kelder</h1>
+    </header>
+    <main id="app"></main>
+    <template id="inventory-selector-template">
+      <section class="card">
+        <h2>Kies een voorraad</h2>
+        <div class="form-group">
+          <label for="inventory-id-input">Voer een voorraad-ID in</label>
+          <input id="inventory-id-input" type="text" placeholder="Bijv. ABC123" />
+        </div>
+        <div class="actions">
+          <button class="primary" data-action="join">Voorraad openen</button>
+        </div>
+        <hr />
+        <div class="form-group">
+          <label>Nieuwe voorraad starten</label>
+          <button class="secondary" data-action="create">Maak nieuw voorraad-ID</button>
+        </div>
+        <p class="inventory-result" hidden></p>
+      </section>
+    </template>
+    <template id="app-template">
+      <section class="card">
+        <div class="inventory-banner">
+          <span>Voorraad-ID:</span>
+          <code data-inventory-id></code>
+          <button class="secondary" data-action="change">Andere voorraad</button>
+        </div>
+        <nav class="tabs">
+          <button class="tab active" data-tab="scan">Scan</button>
+          <button class="tab" data-tab="inventory">Mijn voorraad</button>
+        </nav>
+        <section class="tab-content" id="scan-tab" data-tab="scan"></section>
+        <section class="tab-content hidden" id="inventory-tab" data-tab="inventory"></section>
+      </section>
+    </template>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
